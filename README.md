@@ -1,12 +1,15 @@
 # Unidad 5
 ## Datos del alumno
 
-Nombre del alumno: Jaime Albero Waldemar Morales Sáenz
-
+Datos de los alumnos
+Nombre de los alumnos:
+JAIME ALBERTO WALDEMAR MORALES SÁENZ
+MARCO ISAI OLIVAS CASTAÑEDA
+MIRANDA BARRAZA PEREA
+CRISTIAN GABRIEL PALMA MÉNDEZ
 N.º de control: 25410157
-
+N° de control: 25410165
+N.º de control: 25410166
+N° de control: 25410144
 Carrera: Ingeniería en sistemas computacionales
-
 Materia: Estructura de datos
-
----
